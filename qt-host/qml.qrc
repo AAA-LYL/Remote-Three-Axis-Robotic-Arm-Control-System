@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/">
+        <file>Main.qml</file>
+        <file>MainPage.qml</file>
+        <file>VirtualJoystick.qml</file>
+        <file>SliderBar.qml</file>
+        <file>ArmCanvas.qml</file>
+        <file>SettingsPage.qml</file>
+        <file>CoordinatePage.qml</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,43 @@
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.user
+*.suo
+*.userprefs
+*.autosave
+
+# Generic build outputs
+build/
+out/
+bin/
+obj/
+dist/
+CMakeCache.txt
+CMakeFiles/
+cmake-build-*/
+compile_commands.json
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.exe
+
+# Qt
+qt-host/.qtcreator/
+qt-host/build/
+
+# STM32 generated or build-only outputs
+stm32-firmware/Debug/
+stm32-firmware/Release/
+stm32-firmware/cmake-build-*/
+stm32-firmware/MDK-ARM/dd/
+stm32-firmware/*.elf
+stm32-firmware/*.hex
+stm32-firmware/*.bin
+stm32-firmware/*.map
+stm32-firmware/Inc/
